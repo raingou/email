@@ -53,7 +53,7 @@ new_sqlite_classes = ["MailHub"]
 #domain = ["raingou.com"]				# Mail domains; multiple allowed, e.g. ["example1.com","example2.com"]
 #admin = "admin@raingou.com"					# Admin email, e.g. admin@example.com
 #password = ""				# Admin password; used on init if the admin user does not exist
-#jwt_secret = ""			# JWT secret; any random string
+#jwt_secret = "adf2434dfad#12fdf"			# JWT secret; any random string
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
